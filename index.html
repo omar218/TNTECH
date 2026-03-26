@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TNTECH - Innovation Technologique</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; color: #333; }
+        header { background: linear-gradient(135deg, #0f3460, #1e3c72); color: white; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 2rem; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center; padding: 150px 2rem 100px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        section { padding: 80px 0; }
+        h2 { text-align: center; margin-bottom: 3rem; color: #0f3460; }
+        .services-grid, .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .service-card, .pricing-card { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s; }
+        .service-card:hover, .pricing-card:hover { transform: translateY(-10px); }
+        .pricing-card.featured { border: 3px solid #0f3460; }
+        .price { font-size: 2.5rem; color: #0f3460; font-weight: bold; }
+        .contact { background: #f8f9fa; text-align: center; }
+        .contact-info { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; font-size: 1.2rem; }
+        footer { background: #0f3460; color: white; text-align: center; padding: 2rem; }
+        @media (max-width: 768px) { nav ul { flex-direction: column; } .hero { padding: 120px 1rem 80px; } .contact-info { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">TNTECH</div>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tarifs">Tarifs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero">
+        <div class="container">
+            <h1>TNTECH - L'Innovation Technologique à Abidjan</h1>
+            <p>Nous transformons vos idées en solutions digitales innovantes pour booster votre entreprise en Côte d'Ivoire.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Nos Services Digitaux</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Développement Web & Apps</h3>
+                    <p>Sites responsive, applications mobiles et web progressives sur mesure.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Intelligence Artificielle</h3>
+                    <p>Chatbots, analyse de données et automation IA pour optimiser vos processus.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Marketing Digital</h3>
+                    <p>SEO, réseaux sociaux, publicités ciblées et growth hacking.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Cybersécurité</h3>
+                    <p>Audit, protection des données et conformité RGPD pour vos systèmes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tarifs">
+        <div class="container">
+            <h2>Grille Tarifaire (en FCFA)</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <div class="price">150 000 FCFA</div>
+                    <ul>
+                        <li>Site vitrine simple (5 pages)</li>
+                        <li>Design responsive</li>
+                        <li>1 mois de maintenance</li>
+                    </ul>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Premium</h3>
+                    <div class="price">750 000 FCFA</div>
+                    <ul>
+                        <li>Site dynamique + blog</li>
+                        <li>SEO optimisé</li>
+                        <li>Formation + 6 mois support</li>
+                    </ul>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">2 500 000 FCFA+</div>
+                    <ul>
+                        <li>App mobile + IA personnalisée</li>
+                        <li>Intégration CRM</li>
+                        <li>Support 24/7 annuel</li>
+                    </ul>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem; font-style: italic;">*Tarifs HT. Devis personnalisé gratuit. Adaptés au marché ivoirien.[web:12][web:14][web:18]</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contactez-Nous</h2>
+            <div class="contact-info">
+                <div>
+                    <strong>Directeur: Omar Fall</strong><br>
+                    <strong>Téléphone:</strong> 074 764 34 20
+                </div>
+                <div>
+                    <strong>Adresse:</strong> Abidjan, District Autonome d'Abidjan, Côte d'Ivoire<br>
+                    <strong>Email:</strong> contact@tntech.ci
+                </div>
+            </div>
+            <form style="max-width: 600px; margin: 2rem auto; display: flex; flex-direction: column; gap: 1rem;">
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <textarea placeholder="Votre message" rows="5" required></textarea>
+                <button type="submit" style="background: #0f3460; color: white; padding: 1rem; border: none; border-radius: 5px; font-size: 1.1rem;">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TNTECH. Tous droits réservés. Innovation technologique à Abidjan.</p>
+    </footer>
+
+    <script>
+        // Navigation fluide
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+        // Formulaire (simulation)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Message envoyé ! Nous vous contactons bientôt.');
+        });
+    </script>
+</body>
+</html>
